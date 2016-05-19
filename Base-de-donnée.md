@@ -9,5 +9,7 @@ Ce qui me donne le schéma relationnel suivant :
 - Plat(<u>id</u>, libelle, description, url_image, comm_Chef, prix);
 
 La table Admin_temp contient les administrateurs non valides, puis ils sont insérés dans la table Admin une fois le compte validé.
+
 Les clients sont dissociés et stockés dans une table autre que leur réservation. Ceci permet de tenir une liste des clients du restaurant et des lecteurs potentiels de la news letter.
+
 La table Plat contient les plats à l'affiche. Le champ url_image permet de stocker le lien de l'image du plat à afficher.
