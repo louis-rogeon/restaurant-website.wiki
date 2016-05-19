@@ -20,4 +20,4 @@ Les clients sont dissociés et stockés dans une table autre que leur réservati
 La table Plat contient les plats à l'affiche. Le champ url_image permet de stocker le lien de l'image du plat à afficher.
 
 
-####Triggers
+####Triggers :
