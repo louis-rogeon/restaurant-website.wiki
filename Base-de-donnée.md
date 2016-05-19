@@ -1,5 +1,7 @@
 ##La base de donnée
 
+Le SGBD du site est le **MySQL** implémenté facilement grâce au module **mysql** de **Nodejs**.
+
 Après étude de l'analyse fonctionnelle, j'ai pu en déduire ce [diagramme de classe](https://www.dropbox.com/s/nxc5utgglacl90f/diagramme%20de%20classe.png?dl=0).
 Ce qui me donne le schéma relationnel suivant : 
 - Admin(<u>id</u>, pseudo, mdp, prenom, nom, email);
