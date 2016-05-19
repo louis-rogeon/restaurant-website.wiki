@@ -1,6 +1,6 @@
 ##La base de donnée
 
-Après étude de l'analyse fonctionnelle, j'ai pu en tirer le [diagramme de classe](https://www.dropbox.com/s/nxc5utgglacl90f/diagramme%20de%20classe.png?dl=0) suivant.
+Après étude de l'analyse fonctionnelle, j'ai pu en déduire ce [diagramme de classe](https://www.dropbox.com/s/nxc5utgglacl90f/diagramme%20de%20classe.png?dl=0).
 Ce qui me donne le schéma relationnel suivant : 
 - Admin(<u>id</u>, pseudo, mdp, prenom, nom, email);
 - Admin_temp(<u>id</u>, pseudo, mdp, prenom, nom, email);
