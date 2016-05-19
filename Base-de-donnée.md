@@ -2,7 +2,7 @@
 
 ####SGBD Utilisé : 
 Le SGBD du site est le **MySQL** implémenté facilement grâce au module **mysql** de **Nodejs**.
-Je l'ai choisi pour sa prise en main facile, de plus c'est la première fois que je travaille avec un SGBD et celui-ci semblait efficace.
+Je l'ai choisi pour sa prise en main facile, de plus c'est la première fois que j'ai besoin de travailler avec un SGBD et celui-ci semblait efficace.
 
 ####Etude de la BD : 
 Après étude de l'analyse fonctionnelle, j'ai pu en déduire ce [diagramme de classe](https://www.dropbox.com/s/nxc5utgglacl90f/diagramme%20de%20classe.png?dl=0).
