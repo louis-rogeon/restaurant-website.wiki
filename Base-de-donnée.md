@@ -18,3 +18,6 @@ La table Admin_temp contient les administrateurs non valides, puis ils sont ins�
 Les clients sont dissociés et stockés dans une table autre que leur réservation. Ceci permet de tenir une liste des clients du restaurant et des lecteurs potentiels de la news letter.
 
 La table Plat contient les plats à l'affiche. Le champ url_image permet de stocker le lien de l'image du plat à afficher.
+
+
+####Triggers
