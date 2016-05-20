@@ -47,4 +47,4 @@ BEGIN
   ENDIF;  
 END;**
 
-Etant donné qu'il m'est impossible de créer ces triggers sur la BD en ligne, j'ai du intégrer ces vérifications dans le code Nodejs.
+Etant donné qu'il m'est impossible de créer ces triggers sur la BD en ligne, j'ai du intégrer ces vérifications dans le code Nodejs (ce qui le rend plus lourd et moins facilement maintenable).
