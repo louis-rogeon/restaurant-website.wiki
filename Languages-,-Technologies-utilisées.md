@@ -12,4 +12,7 @@ Je me suis également servi du système de template **EJS**. Celui-ci permet de 
 ####Déploiement : 
 
 Le site est déployé grâce aux serveurs d'[**Heroku**](https://heroku.com). Le déploiement est très facile grâce à l'usage de Github et se fait en quelques lignes entrées dans le terminal de commandes.
-La base de donnée est hébergée sur les serveurs de **clearDB** que j'ai choisi pour sa simplicité d'utilisation en tant que add-on d'Heroku.
+La base de donnée est hébergée sur les serveurs de **clearDB** que j'ai choisi pour sa simplicité d'utilisation en tant qu'add-on d'Heroku.
+
+
+#######On peut résumer les interactions des technologies utilisées par [ce schéma.]
