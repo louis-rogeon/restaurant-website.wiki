@@ -45,4 +45,4 @@ BEGIN
   IF (nbr_places_res+NEW.nbr_Invites > nbr_places_max ) THEN
     DELETE FROM Reservation WHERE id_Resa = NEW.id_Resa;
   ENDIF;
-END;
+END;**
