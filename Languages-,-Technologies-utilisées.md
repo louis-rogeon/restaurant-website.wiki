@@ -15,4 +15,4 @@ Le site est déployé grâce aux serveurs d'[**Heroku**](https://heroku.com). Le
 La base de donnée est hébergée sur les serveurs de **clearDB** que j'ai choisi pour sa simplicité d'utilisation en tant qu'add-on d'Heroku.
 
 
-#######On peut résumer les interactions des technologies utilisées par [ce schéma.]
+######On peut résumer les interactions des technologies utilisées par [ce schéma].
