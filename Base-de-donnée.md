@@ -30,19 +30,19 @@ Cependant j'ai pu les mettre en place sur une BD locale. La création de la BD e
 
 -Le premier supprime automatiquement le compte Admin_temp correspondant au compte Admin lorsque ce dernier est validé.
 
-**CREATE TRIGGER after_insert_admin AFTER INSERT
-ON Admin FOR EACH ROW
+**CREATE TRIGGER after_insert_admin AFTER INSERT  
+ON Admin FOR EACH ROW  
 DELETE FROM Admin_temp WHERE pseudo=NEW.pseudo;**
 
 
 -Le deuxième se charge de vérifier si il reste de la place avec d'insérer une réservation. Annule si dans l'intervalle [heure_Resa-1 , heure_Resa+1] il y a plus de nbr_places_max réservées (ici nbr_places_max = 30).
 
-**CREATE TRIGGER before_insert_reservation AFTER INSERT
-ON Reservation FOR EACH ROW
-BEGIN
-  SELECT count(*) as nbr_places_res FROM Reservation WHERE DATEDIFF(NEW.date_Resa,date_Resa)=0 AND TIMESTAMPDIFF(MINUTE,NEW.date_Resa,date_Resa)<=60 AND TIMESTAMPDIFF(MINUTE,NEW.date_Resa,date_Resa)>=-60;
-  SET nbr_places_max = 30;
-  IF (nbr_places_res+NEW.nbr_Invites > nbr_places_max ) THEN
-    DELETE FROM Reservation WHERE id_Resa = NEW.id_Resa;
-  ENDIF;
+**CREATE TRIGGER before_insert_reservation AFTER INSERT  
+ON Reservation FOR EACH ROW  
+BEGIN  
+  SELECT count(*) as nbr_places_res FROM Reservation WHERE DATEDIFF(NEW.date_Resa,date_Resa)=0 AND TIMESTAMPDIFF(MINUTE,NEW.date_Resa,date_Resa)<=60 AND TIMESTAMPDIFF(MINUTE,NEW.date_Resa,date_Resa)>=-60;  
+  SET nbr_places_max = 30;  
+  IF (nbr_places_res+NEW.nbr_Invites > nbr_places_max ) THEN  
+    DELETE FROM Reservation WHERE id_Resa = NEW.id_Resa;  
+  ENDIF;  
 END;**
