@@ -25,7 +25,7 @@ La table Plat contient les plats à l'affiche. Le champ url_image permet de stoc
 ####Triggers : 
 
 L'objectif du projet scolaire était de faire une BD comportant 5 tables ainsi que 2 triggers.
-Il m'a été impossible de créer ces triggers sur la BD hébergée par clearDB, en effet il semblerait que ce dernier bloque la possibilité de créer des routines sur les comptes gratuits.
+Il m'a été impossible de créer ces triggers sur la BD hébergée par clearDB, en effet il semblerait que ce dernier bloque la possibilité de créer des routines sur les comptes gratuits (pas de super privilèges).
 Cependant j'ai pu les mettre en place sur une BD locale. La création de la BD est effectuée par le fichier setupBD.sql, vous pouvez retrouver ici les triggers : 
 
 -Le premier supprime automatiquement le compte Admin_temp correspondant au compte Admin lorsque ce dernier est validé.
@@ -46,3 +46,5 @@ BEGIN
     DELETE FROM Reservation WHERE id_Resa = NEW.id_Resa;  
   ENDIF;  
 END;**
+
+Etant donné qu'il m'est impossible de créer ces triggers sur la BD en ligne, j'ai du intégrer ces vérifications dans le code Nodejs.
