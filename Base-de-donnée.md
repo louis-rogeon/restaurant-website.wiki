@@ -29,11 +29,14 @@ Il m'a été impossible de créer ces triggers sur la BD hébergée par clearDB,
 Cependant j'ai pu les mettre en place sur une BD locale. La création de la BD est effectuée par le fichier setupBD.sql, vous pouvez retrouver ici les triggers : 
 
 -Le premier supprime automatiquement le compte Admin_temp correspondant au compte Admin lorsque ce dernier est validé.
+
 CREATE TRIGGER after_insert_admin AFTER INSERT
 ON Admin FOR EACH ROW
 DELETE FROM Admin_temp WHERE pseudo=NEW.pseudo;
 
+
 -Le deuxième se charge de vérifier si il reste de la place avec d'insérer une réservation. Annule si dans l'intervalle [heure_Resa-1 , heure_Resa+1] il y a plus de nbr_places_max réservées (ici nbr_places_max = 30).
+
 CREATE TRIGGER before_insert_reservation AFTER INSERT
 ON Reservation FOR EACH ROW
 BEGIN
