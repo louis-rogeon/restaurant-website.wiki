@@ -10,4 +10,4 @@ For that I used Bootstrap's framework which allows me to generate a very simple 
 
   
 
-We can say that the website created is solid and Le site créé est donc solide et sobre (il suffit d'intégrer un template ou d'en créer un pour obtenir un site personnalisé).
+We can say that the website created is solid and sober (we just have to integrate a template to get a personalized site).
